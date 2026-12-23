@@ -197,6 +197,14 @@ RELEVANCE_RULES: dict[str, dict[str, Any]] = {
     },
 }
 
+# Алкоголь иногда попадает в выдачу по продуктовым запросам (например,
+# «медовуха вишня-банан» в Магните на запрос «Банан»). Он не является
+# заменой ни одному товару каталога, поэтому отсекается для всех позиций.
+UNIVERSAL_EXCLUDE = (
+    r"медовух|алкогол|\bпивн|\bпив[оа]\b|\bвинн|\bвин[оа]\b|сидр|лик[её]р|"
+    r"наливк|настойк|\bджин\b|\bром\b|ромов|виски|коньяк|бренди|сангри|глинтвейн"
+)
+
 
 PRINT_LOCK = threading.Lock()
 
@@ -415,6 +423,8 @@ def extract_offer(
         if normalized is None:
             continue
         title = normalized["title"]
+        if re.search(UNIVERSAL_EXCLUDE, title, re.IGNORECASE):
+            continue
         if not re.search(rule["require"], title, re.IGNORECASE):
             continue
         if re.search(rule["exclude"], title, re.IGNORECASE):

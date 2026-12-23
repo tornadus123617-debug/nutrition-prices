@@ -3,5 +3,6 @@ __pycache__/
 *.pyc
 .raw/
 run-report.json
+prices.next.json
 test_*.py
 Untitled-1.py
