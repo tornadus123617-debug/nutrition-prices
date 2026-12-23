@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T10:31:23Z",
+  "updatedAt": "2026-12-23T11:17:34Z",
   "currency": "RUB",
   "stores": [
     {
@@ -1182,5 +1182,10 @@
         }
       }
     }
-  ]
+  ],
+  "storeUpdatedAt": {
+    "pyaterochka": "2026-12-23T10:31:23Z",
+    "magnit": "2026-12-23T11:17:34Z",
+    "auchan": "2026-12-23T10:31:23Z"
+  }
 }
