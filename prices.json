@@ -1,0 +1,1186 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-23T10:31:23Z",
+  "currency": "RUB",
+  "stores": [
+    {
+      "id": "pyaterochka",
+      "name": "Пятёрочка",
+      "color": "#C75B5B"
+    },
+    {
+      "id": "magnit",
+      "name": "Магнит",
+      "color": "#B8495A"
+    },
+    {
+      "id": "auchan",
+      "name": "Ашан",
+      "color": "#C75B3D"
+    }
+  ],
+  "coverage": {
+    "productsTotal": 28,
+    "productsWithPrices": 28,
+    "offersTotal": 73,
+    "storesTotal": 3
+  },
+  "products": [
+    {
+      "id": "oat_flakes",
+      "name": "Овсяные хлопья",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 28.99,
+        "magnit": 19.99,
+        "auchan": 73.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 28.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Хлопья Геркулес овсяные (400 г)",
+          "productId": "2105514",
+          "url": "https://5ka.ru/product/--2105514/",
+          "unitPriceRub": 72.47,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
+        },
+        "magnit": {
+          "price": 19.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Хлопья Моя цена Геркулес овсяные 400г",
+          "productId": "3284010204",
+          "url": "https://magnit.ru/product/3284010204-moya_tsena_krupa_gerkules_fas_400g_6",
+          "unitPriceRub": 49.97,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
+        },
+        "auchan": {
+          "price": 73.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Хлопья овсяные АШАН Красная птица быстрого приготовления, 400 г",
+          "productId": "kp-hlopya-ovsyanye-2-400g",
+          "url": "https://www.auchan.ru/product/kp-hlopya-ovsyanye-2-400g/",
+          "unitPriceRub": 184.97,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
+        }
+      }
+    },
+    {
+      "id": "blueberries",
+      "name": "Черника",
+      "unit": 100,
+      "unitLabel": "уп. 100г",
+      "prices": {
+        "pyaterochka": 314.99,
+        "magnit": 319.99,
+        "auchan": 229.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 314.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Черника Global Village замороженная (300 г)",
+          "productId": "4102515",
+          "url": "https://5ka.ru/product/--4102515/",
+          "unitPriceRub": 1049.97,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.3
+        },
+        "magnit": {
+          "price": 319.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Черника быстрозамороженная Premiere of Taste 300г",
+          "productId": "1000313259",
+          "url": "https://magnit.ru/product/1000313259-premiere_of_taste_chernika_zamor_300g_d_p_10",
+          "unitPriceRub": 1066.63,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.3
+        },
+        "auchan": {
+          "price": 229.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Черника АШАН Красная птица садовая замороженная, 300 г",
+          "productId": "chernika-kazhdyy-den-300-g",
+          "url": "https://www.auchan.ru/product/chernika-kazhdyy-den-300-g/",
+          "unitPriceRub": 766.63,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.3
+        }
+      }
+    },
+    {
+      "id": "milk_2_5",
+      "name": "Молоко 2.5%",
+      "unit": 1000,
+      "unitLabel": "уп. 1л",
+      "prices": {
+        "pyaterochka": 74.99,
+        "magnit": 51.99,
+        "auchan": 67.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 74.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Молоко Станция Молочная пастеризованное 2.5% БЗМЖ (900 мл)",
+          "productId": "4066122",
+          "url": "https://5ka.ru/product/--4066122/",
+          "unitPriceRub": 83.32,
+          "unitPriceUnit": "l",
+          "packageQuantity": 0.9
+        },
+        "magnit": {
+          "price": 51.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Молоко пастеризованное Моя цена 2.5% 800мл",
+          "productId": "8000135023",
+          "url": "https://magnit.ru/product/8000135023-moya_tsena_moloko_paster_2_5_800ml_f_p",
+          "unitPriceRub": 64.99,
+          "unitPriceUnit": "l",
+          "packageQuantity": 0.8
+        },
+        "auchan": {
+          "price": 67.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Молоко пастеризованное питьевое «Милково» цельное в пакете 2,5% ГОСТ БЗМЖ, 800 г",
+          "productId": "moloko-past-2-5-800gr-bzmzh",
+          "url": "https://www.auchan.ru/product/moloko-past-2-5-800gr-bzmzh/",
+          "unitPriceRub": 84.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.8
+        }
+      }
+    },
+    {
+      "id": "chicken_breast",
+      "name": "Куриная грудка",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 439.99,
+        "magnit": 377.98,
+        "auchan": 429.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 439.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Грудка куриная Первая Свежесть без кожи (за кг)",
+          "productId": "2160026",
+          "url": "https://5ka.ru/product/--2160026/",
+          "unitPriceRub": 439.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 377.98,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Грудка цыпленка-бройлера (за 1.05кг)",
+          "productId": "1000233459",
+          "url": "https://magnit.ru/product/1000233459-grudka_tsb_okhl_lotok_1_kg_v_lotok_ooo_soyuzptitseprom_5",
+          "unitPriceRub": 359.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.05
+        },
+        "auchan": {
+          "price": 429.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Грудка куриная «Латифа» Халяль с кожей охлажденная, ~ 1,2 кг",
+          "productId": "grudka_s_kozhey_latifa_ohl",
+          "url": "https://www.auchan.ru/product/grudka_s_kozhey_latifa_ohl/",
+          "unitPriceRub": 358.33,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.2
+        }
+      }
+    },
+    {
+      "id": "buckwheat",
+      "name": "Гречка",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 48.99,
+        "magnit": 67.19,
+        "auchan": 94.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 48.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Гречка ядрица (900 г)",
+          "productId": "3231481",
+          "url": "https://5ka.ru/product/--3231481/",
+          "unitPriceRub": 54.43,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.9
+        },
+        "magnit": {
+          "price": 67.19,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Крупа гречневая ядрица Семейные секреты/Магнит 800г в ассортименте",
+          "productId": "1000303406",
+          "url": "https://magnit.ru/product/1000303406-krupa_grechnevaya_magnit_yadritsa_bystrogo_prigotovleniya_900g",
+          "unitPriceRub": 83.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.8
+        },
+        "auchan": {
+          "price": 94.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Крупа гречневая АШАН Красная птица ядрица, 800 г",
+          "productId": "krupa-grechnevaya-krasnaya-ptica-ashan-yadrica-800-g",
+          "url": "https://www.auchan.ru/product/krupa-grechnevaya-krasnaya-ptica-ashan-yadrica-800-g/",
+          "unitPriceRub": 118.74,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.8
+        }
+      }
+    },
+    {
+      "id": "broccoli",
+      "name": "Брокколи",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 379.99,
+        "magnit": 164.99,
+        "auchan": 369.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 379.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Капуста Брокколи (за кг)",
+          "productId": "48655",
+          "url": "https://5ka.ru/product/--48655/",
+          "unitPriceRub": 379.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 164.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Капуста брокколи быстрозамороженная (за 500г)",
+          "productId": "1000188793",
+          "url": "https://magnit.ru/product/1000188793-kapusta_brokkoli_zamorozhennaya_v_10",
+          "unitPriceRub": 329.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        },
+        "auchan": {
+          "price": 369.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Капуста Брокколи, вес (за 1 кг)",
+          "productId": "1apusta-brokkoli-ves",
+          "url": "https://www.auchan.ru/product/1apusta-brokkoli-ves/",
+          "unitPriceRub": 369.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "salmon",
+      "name": "Лосось",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 829.99,
+        "magnit": 3624.97,
+        "auchan": 259.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 829.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Семга Русское Море филе-кусок слабосоленая (200 г)",
+          "productId": "3387452",
+          "url": "https://5ka.ru/product/--3387452/",
+          "unitPriceRub": 4149.95,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.2
+        },
+        "magnit": {
+          "price": 3624.97,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Лосось потрошеный с головой (за 2.50кг)",
+          "productId": "1000533995",
+          "url": "https://magnit.ru/product/1000533995-losos_potrosh_s_gol_zam_p_up",
+          "unitPriceRub": 1449.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 2.5
+        },
+        "auchan": {
+          "price": 259.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Лосось Polar медальоны порционные, 300 г",
+          "productId": "medalony-polar-iz-lososya-porcionnye-300-g",
+          "url": "https://www.auchan.ru/product/medalony-polar-iz-lososya-porcionnye-300-g/",
+          "unitPriceRub": 866.63,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.3
+        }
+      }
+    },
+    {
+      "id": "quinoa",
+      "name": "Киноа",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 353.99,
+        "auchan": 269.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 353.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Киноа Националь (450 г)",
+          "productId": "3505778",
+          "url": "https://5ka.ru/product/--3505778/",
+          "unitPriceRub": 786.64,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.45
+        },
+        "auchan": {
+          "price": 269.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Киноа АШАН Золотая птица, 500 г",
+          "productId": "kinoa-zolotaya-ptica-500-g",
+          "url": "https://www.auchan.ru/product/kinoa-zolotaya-ptica-500-g/",
+          "unitPriceRub": 539.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        }
+      }
+    },
+    {
+      "id": "spinach",
+      "name": "Шпинат",
+      "unit": 100,
+      "unitLabel": "уп. 100г",
+      "prices": {
+        "pyaterochka": 104.99,
+        "magnit": 259.99,
+        "auchan": 189.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 104.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Шпинат Global Village (70 г)",
+          "productId": "3341914",
+          "url": "https://5ka.ru/product/--3341914/",
+          "unitPriceRub": 1499.86,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.07
+        },
+        "magnit": {
+          "price": 259.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Шпинат Свой урожай быстрозамороженный 400г",
+          "productId": "1000452886",
+          "url": "https://magnit.ru/product/1000452886-svoy_urozhay_shpinat_400g",
+          "unitPriceRub": 649.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
+        },
+        "auchan": {
+          "price": 189.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Шпинат АШАН Красная птица замороженный, 400 г",
+          "productId": "shpinat-rezanyy-400g",
+          "url": "https://www.auchan.ru/product/shpinat-rezanyy-400g/",
+          "unitPriceRub": 474.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
+        }
+      }
+    },
+    {
+      "id": "eggs",
+      "name": "Яйцо куриное",
+      "unit": 500,
+      "unitLabel": "уп. 10шт",
+      "prices": {
+        "pyaterochka": 194.99,
+        "magnit": 159.99,
+        "auchan": 82.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 194.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Яйца куриные Выручай С1 (1.3 кг)",
+          "productId": "4404971",
+          "url": "https://5ka.ru/product/--4404971/",
+          "unitPriceRub": 149.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.3
+        },
+        "magnit": {
+          "price": 159.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Яйцо куриное С1 Тульская 15шт",
+          "productId": "8000163739",
+          "url": "https://magnit.ru/product/8000163739-tulskaya_yaytso_kurinoe_s1_15sht_boks",
+          "unitPriceRub": 10.67,
+          "unitPriceUnit": "pcs",
+          "packageQuantity": 15.0
+        },
+        "auchan": {
+          "price": 82.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Яйцо куриное «Каждый день» С2 белое, 10 шт",
+          "productId": "kd-yayco-kurinoe-s2-10-sht-5",
+          "url": "https://www.auchan.ru/product/kd-yayco-kurinoe-s2-10-sht-5/",
+          "unitPriceRub": 8.3,
+          "unitPriceUnit": "pcs",
+          "packageQuantity": 10.0
+        }
+      }
+    },
+    {
+      "id": "wholegrain_bread",
+      "name": "Хлеб цельнозерновой",
+      "unit": 400,
+      "unitLabel": "уп. 400г",
+      "prices": {
+        "pyaterochka": 114.99,
+        "magnit": 83.99,
+        "auchan": 59.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 114.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Хлеб Рижский хлеб Цельнозерновой ржано-пшеничный (300 г)",
+          "productId": "3633467",
+          "url": "https://5ka.ru/product/--3633467/",
+          "unitPriceRub": 383.3,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.3
+        },
+        "magnit": {
+          "price": 83.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Хлеб Цельнозерновой нарезанный Грiдневъ 250г",
+          "productId": "1000295812",
+          "url": "https://magnit.ru/product/1000295812-khleb_tselnozernovoy_rzhanoy_v_narezke_0_25_kg_polietilenovaya_upakovka_donskie_pekarnye_traditsii_o",
+          "unitPriceRub": 335.96,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.25
+        },
+        "auchan": {
+          "price": 59.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Хлеб ржаной «Хлебное местечко» Двусолодовый на закваске бездрожжевой заварной цельнозерновой ароматный, 300 г",
+          "productId": "hleb-dvuhsolodovyy-300gr",
+          "url": "https://www.auchan.ru/product/hleb-dvuhsolodovyy-300gr/",
+          "unitPriceRub": 199.97,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.3
+        }
+      }
+    },
+    {
+      "id": "tomato",
+      "name": "Помидор",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 259.99,
+        "magnit": 115.69,
+        "auchan": 224.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 259.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Томаты (за кг)",
+          "productId": "202",
+          "url": "https://5ka.ru/product/--202/",
+          "unitPriceRub": 259.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 115.69,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Томаты (за 500г)",
+          "productId": "3412070012",
+          "url": "https://magnit.ru/product/3412070012-tomaty",
+          "unitPriceRub": 231.38,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        },
+        "auchan": {
+          "price": 224.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Томаты круглые красные, вес (за 1 кг)",
+          "productId": "tomat__ves",
+          "url": "https://www.auchan.ru/product/tomat__ves/",
+          "unitPriceRub": 224.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "cottage_cheese_5",
+      "name": "Творог 5%",
+      "unit": 200,
+      "unitLabel": "уп. 200г",
+      "prices": {
+        "magnit": 94.99,
+        "auchan": 69.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 94.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Творог Тбилисский МСЗ 5% 200г",
+          "productId": "1000006915",
+          "url": "https://magnit.ru/product/1000006915-tvorog_5_0_2kg_folga_tbilisskiy_msz_8",
+          "unitPriceRub": 474.95,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.2
+        },
+        "auchan": {
+          "price": 69.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Творог классический «Княгинино» 5% шайба БЗМЖ, 200 г",
+          "productId": "tvorog-5-200g-shayba-knyaginin",
+          "url": "https://www.auchan.ru/product/tvorog-5-200g-shayba-knyaginin/",
+          "unitPriceRub": 349.95,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.2
+        }
+      }
+    },
+    {
+      "id": "banana",
+      "name": "Банан",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "auchan": 149.99
+      },
+      "offers": {
+        "auchan": {
+          "price": 149.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Бананы, вес (за 1 кг)",
+          "productId": "banany_ves",
+          "url": "https://www.auchan.ru/product/banany_ves/",
+          "unitPriceRub": 149.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "natural_yogurt",
+      "name": "Йогурт натуральный",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 62.99,
+        "magnit": 133.99,
+        "auchan": 69.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 62.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Йогурт Neo Классический обогащенный магнием и витамином B6 1.8% БЗМЖ (260 мл)",
+          "productId": "4387789",
+          "url": "https://5ka.ru/product/--4387789/",
+          "unitPriceRub": 242.27,
+          "unitPriceUnit": "l",
+          "packageQuantity": 0.26
+        },
+        "magnit": {
+          "price": 133.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Йогурт Платье в горошек классический термостатный 2.5% 700г",
+          "productId": "1000560069",
+          "url": "https://magnit.ru/product/1000560069-plate_v_goroshek_yogurt_klassich_term_2_5_700g_pl_ved",
+          "unitPriceRub": 191.41,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.7
+        },
+        "auchan": {
+          "price": 69.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Биойогурт густой ложковый «ЦарКа» натуральный без добавок 2%, 400 г",
+          "productId": "bioyogurt-carka-2-400-g",
+          "url": "https://www.auchan.ru/product/bioyogurt-carka-2-400-g/",
+          "unitPriceRub": 174.97,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
+        }
+      }
+    },
+    {
+      "id": "apple",
+      "name": "Яблоко",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 79.99,
+        "magnit": 113.98,
+        "auchan": 109.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 79.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Яблоки садовые (за кг)",
+          "productId": "807",
+          "url": "https://5ka.ru/product/--807/",
+          "unitPriceRub": 79.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 113.98,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Яблоки красные (за 1.20кг)",
+          "productId": "8000020105",
+          "url": "https://magnit.ru/product/8000020105-yabloki_krasnye_fasovannye_1kg",
+          "unitPriceRub": 94.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.2
+        },
+        "auchan": {
+          "price": 109.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Яблоки Айдаред, вес (за 1 кг)",
+          "productId": "yabloki_aydared_ves",
+          "url": "https://www.auchan.ru/product/yabloki_aydared_ves/",
+          "unitPriceRub": 109.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "almonds",
+      "name": "Миндаль",
+      "unit": 100,
+      "unitLabel": "уп. 100г",
+      "prices": {
+        "pyaterochka": 192.99,
+        "magnit": 149.99,
+        "auchan": 999.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 192.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Ядра миндаля Красная цена жареные (за 100 г)",
+          "productId": "4070211",
+          "url": "https://5ka.ru/product/--4070211/",
+          "unitPriceRub": 1929.9,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.1
+        },
+        "magnit": {
+          "price": 149.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Миндаль Моя цена жареный 90г",
+          "productId": "1000300853",
+          "url": "https://magnit.ru/product/1000300853-mindal_moya_tsena_zharenyy_100g",
+          "unitPriceRub": 1666.56,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.09
+        },
+        "auchan": {
+          "price": 999.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Миндаль сушеный «Каждый день», 750 г",
+          "productId": "kd-mindal-sushenyy-750-g",
+          "url": "https://www.auchan.ru/product/kd-mindal-sushenyy-750-g/",
+          "unitPriceRub": 1333.32,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.75
+        }
+      }
+    },
+    {
+      "id": "honey",
+      "name": "Мёд",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 719.99,
+        "magnit": 179.99,
+        "auchan": 114.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 719.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Мёд Берестов А.С. Избранное Алтайцвет Гречишный (500 г)",
+          "productId": "4430293",
+          "url": "https://5ka.ru/product/--4430293/",
+          "unitPriceRub": 1439.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        },
+        "magnit": {
+          "price": 179.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Натуральный мёд Цветочный Разнотравье Premiere Of Taste 320г",
+          "productId": "8000050427",
+          "url": "https://magnit.ru/product/8000050427-premiere_of_taste_med_nat_tsvetochnyy_raznotrave_320g_st_ban",
+          "unitPriceRub": 562.47,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.32
+        },
+        "auchan": {
+          "price": 114.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Мед «Медовый Спас» натуральный цветочный, 250 г",
+          "productId": "med-medovyy-spas-naturalnyy-cvetochnyy-250-g",
+          "url": "https://www.auchan.ru/product/med-medovyy-spas-naturalnyy-cvetochnyy-250-g/",
+          "unitPriceRub": 459.96,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.25
+        }
+      }
+    },
+    {
+      "id": "olive_oil",
+      "name": "Масло оливковое",
+      "unit": 500,
+      "unitLabel": "уп. 500мл",
+      "prices": {
+        "pyaterochka": 449.99,
+        "auchan": 1149.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 449.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Масло оливковое Olivea Extra Virgin нерафинированное первого холодного отжима (500 мл)",
+          "productId": "4343609",
+          "url": "https://5ka.ru/product/--4343609/",
+          "unitPriceRub": 899.98,
+          "unitPriceUnit": "l",
+          "packageQuantity": 0.5
+        },
+        "auchan": {
+          "price": 1149.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Масло оливковое Filippo Berio Extra Virgin Италия, 1 л",
+          "productId": "oliv-maslo-e-v-1l-fb",
+          "url": "https://www.auchan.ru/product/oliv-maslo-e-v-1l-fb/",
+          "unitPriceRub": 1149.99,
+          "unitPriceUnit": "l",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "potato",
+      "name": "Картофель",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 38.99,
+        "magnit": 299.95,
+        "auchan": 54.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 38.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Картофель фасованный (за кг)",
+          "productId": "31893",
+          "url": "https://5ka.ru/product/--31893/",
+          "unitPriceRub": 38.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 299.95,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Картофель (за 5кг)",
+          "productId": "1000427582",
+          "url": "https://magnit.ru/product/1000427582-kartofel_fasovannyy_5_kg",
+          "unitPriceRub": 59.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 5.0
+        },
+        "auchan": {
+          "price": 54.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Социальный товар Картофель, ~ 5 кг",
+          "productId": "kartofel-belyy-fruttauer-3-kg",
+          "url": "https://www.auchan.ru/product/kartofel-belyy-fruttauer-3-kg/",
+          "unitPriceRub": 11.0,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 5.0
+        }
+      }
+    },
+    {
+      "id": "beef",
+      "name": "Говядина",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 1119.0,
+        "magnit": 939.99,
+        "auchan": 1149.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 1119.0,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Часть говядины шейная (за кг)",
+          "productId": "4429449",
+          "url": "https://5ka.ru/product/--4429449/",
+          "unitPriceRub": 1119.0,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 939.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Говядина лопаточная часть без кости крупнокусковая (за 1кг)",
+          "productId": "1149990003",
+          "url": "https://magnit.ru/product/1149990003-k_k_lopatochnaya_chast_govyadiny_b_k_okhl_sp_gm",
+          "unitPriceRub": 939.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "auchan": {
+          "price": 1149.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Тазобедренная часть говяжья АШАН Красная птица бескостная охлажденная, ~ 1,9 кг",
+          "productId": "tazobedr-chast-govyazhya-bk",
+          "url": "https://www.auchan.ru/product/tazobedr-chast-govyazhya-bk/",
+          "unitPriceRub": 605.26,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.9
+        }
+      }
+    },
+    {
+      "id": "pasta",
+      "name": "Паста",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 439.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 439.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Паста Casa Rinaldi Касаречче из твёрдых сортов пшеницы (500 г)",
+          "productId": "4068065",
+          "url": "https://5ka.ru/product/--4068065/",
+          "unitPriceRub": 879.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        }
+      }
+    },
+    {
+      "id": "white_rice",
+      "name": "Рис белый",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 939.99,
+        "magnit": 169.99,
+        "auchan": 109.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 939.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Рис Мистраль Кубань белый круглозёрный (5 кг)",
+          "productId": "4071773",
+          "url": "https://5ka.ru/product/--4071773/",
+          "unitPriceRub": 188.0,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 5.0
+        },
+        "magnit": {
+          "price": 169.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Рис Краснодарский белый круглозерный Националь 900г",
+          "productId": "2400008529",
+          "url": "https://magnit.ru/product/2400008529-ris_kruglozernyy_natsional_krasnodarskiy_900g",
+          "unitPriceRub": 188.88,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.9
+        },
+        "auchan": {
+          "price": 109.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Рис для суши MIDORI шлифованный Китай, 450 г",
+          "productId": "ris-dlya-sushi-midori-shlifovannyy-450-g",
+          "url": "https://www.auchan.ru/product/ris-dlya-sushi-midori-shlifovannyy-450-g/",
+          "unitPriceRub": 244.42,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.45
+        }
+      }
+    },
+    {
+      "id": "pikeperch",
+      "name": "Судак",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "auchan": 699.99
+      },
+      "offers": {
+        "auchan": {
+          "price": 699.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Судак замороженный АШАН Красная птица неразделанный, ~ 1 кг",
+          "productId": "kp-sudak-n-r-s-m-ves",
+          "url": "https://www.auchan.ru/product/kp-sudak-n-r-s-m-ves/",
+          "unitPriceRub": 699.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "cod",
+      "name": "Треска",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 1299.0,
+        "auchan": 999.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 1299.0,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Треска Borealis филе без кожи замороженное (750 мл)",
+          "productId": "3646643",
+          "url": "https://5ka.ru/product/--3646643/",
+          "unitPriceRub": 1732.0,
+          "unitPriceUnit": "l",
+          "packageQuantity": 0.75
+        },
+        "auchan": {
+          "price": 999.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Треска замороженная филе порционное без костей, вес (за 1 кг)",
+          "productId": "treska-file-porc-b-k-ves",
+          "url": "https://www.auchan.ru/product/treska-file-porc-b-k-ves/",
+          "unitPriceRub": 999.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "carrot",
+      "name": "Морковь",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 36.99,
+        "magnit": 78.59
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 36.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Морковь (за кг)",
+          "productId": "2138999",
+          "url": "https://5ka.ru/product/--2138999/",
+          "unitPriceRub": 36.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 78.59,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Морковь мытая (за 1кг)",
+          "productId": "8000114060",
+          "url": "https://magnit.ru/product/8000114060-morkov_mytaya_1kg_bf_",
+          "unitPriceRub": 78.59,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "cucumber",
+      "name": "Огурец",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 309.99,
+        "magnit": 121.49,
+        "auchan": 234.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 309.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Огурцы среднеплодные (за кг)",
+          "productId": "4314547",
+          "url": "https://5ka.ru/product/--4314547/",
+          "unitPriceRub": 309.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 121.49,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Огурцы среднеплодные (за 500г)",
+          "productId": "3412110001",
+          "url": "https://magnit.ru/product/3412110001-ogurtsy_gladkie",
+          "unitPriceRub": 242.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        },
+        "auchan": {
+          "price": 234.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Огурцы среднеплодные гладкие, вес (за 1 кг)",
+          "productId": "ogurec_sredniy_gladkiy_ves",
+          "url": "https://www.auchan.ru/product/ogurec_sredniy_gladkiy_ves/",
+          "unitPriceRub": 234.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "flour",
+      "name": "Мука",
+      "unit": 2000,
+      "unitLabel": "уп. 2кг",
+      "prices": {
+        "pyaterochka": 57.99,
+        "magnit": 53.99,
+        "auchan": 104.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 57.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Мука Пшеничная в ассортименте (2 кг)",
+          "productId": "3231328",
+          "url": "https://5ka.ru/product/--3231328/",
+          "unitPriceRub": 29.0,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 2.0
+        },
+        "magnit": {
+          "price": 53.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Мука Пшеничная 2кг в ассортименте",
+          "productId": "1042229921",
+          "url": "https://magnit.ru/product/1042229921-muka_pshenichnaya_khlebopekarnaya_2kg",
+          "unitPriceRub": 27.0,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 2.0
+        },
+        "auchan": {
+          "price": 104.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Мука пшеничная АШАН Красная птица высшего сорта, 2 кг",
+          "productId": "kp-muka-v-s-2-kg-gost",
+          "url": "https://www.auchan.ru/product/kp-muka-v-s-2-kg-gost/",
+          "unitPriceRub": 52.49,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 2.0
+        }
+      }
+    }
+  ]
+}

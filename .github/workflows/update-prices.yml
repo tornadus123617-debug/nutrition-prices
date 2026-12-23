@@ -1,0 +1,80 @@
+name: Update prices
+
+# Ежедневно в 06:00 по Москве (03:00 UTC) + запуск вручную из вкладки Actions.
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+# Нужно, чтобы workflow мог коммитить обновлённый prices.json обратно в main.
+permissions:
+  contents: write
+
+concurrency:
+  group: update-prices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      PYTHONIOENCODING: utf-8
+      # Пакет ru-marketplace-mcp умеет запускать Chrome в headless-режиме на Linux.
+      CHROME_HEADLESS: "1"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v5
+
+      # Нужен только для Пятёрочки (CDP-источник). Если шаг не удался,
+      # Магнит и Ашан всё равно обновятся: цена берётся, пока хватает лимитов.
+      - name: Start Chrome (optional; needed for Pyaterochka)
+        continue-on-error: true
+        timeout-minutes: 8
+        run: |
+          uvx 'ru-marketplace-mcp==3.1.1' browser start --hidden
+          uvx 'ru-marketplace-mcp==3.1.1' browser status
+
+      - name: Update prices
+        timeout-minutes: 30
+        run: |
+          python update_prices.py \
+            --stores pyaterochka,magnit,auchan \
+            --output prices.json \
+            --report run-report.json \
+            --raw-dir "$RUNNER_TEMP/marketplace-raw" \
+            --timeout 35 \
+            --max-seconds 1200 \
+            --limit 20 \
+            --min-products 20 \
+            --min-stores 2
+
+      - name: Upload run report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: price-run-report
+          path: run-report.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Commit prices.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- prices.json
+          if git diff --cached --quiet; then
+            echo "prices.json не изменился — коммит не нужен"
+            exit 0
+          fi
+          git commit -m "chore: update prices ($(date -u +%Y-%m-%d))"
+          git push
