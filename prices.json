@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T11:17:34Z",
+  "updatedAt": "2026-12-24T03:38:45Z",
   "currency": "RUB",
   "stores": [
     {
@@ -527,7 +527,7 @@
       "unitLabel": "уп. 500г",
       "prices": {
         "pyaterochka": 259.99,
-        "magnit": 115.69,
+        "magnit": 120.84,
         "auchan": 224.99
       },
       "offers": {
@@ -543,13 +543,13 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 115.69,
+          "price": 120.84,
           "priceKind": "regular",
           "isComparable": true,
           "title": "Томаты (за 500г)",
           "productId": "3412070012",
           "url": "https://magnit.ru/product/3412070012-tomaty",
-          "unitPriceRub": 231.38,
+          "unitPriceRub": 241.68,
           "unitPriceUnit": "kg",
           "packageQuantity": 0.5
         },
@@ -572,20 +572,20 @@
       "unit": 200,
       "unitLabel": "уп. 200г",
       "prices": {
-        "magnit": 94.99,
+        "magnit": 46.79,
         "auchan": 69.99
       },
       "offers": {
         "magnit": {
-          "price": 94.99,
+          "price": 46.79,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Творог Тбилисский МСЗ 5% 200г",
-          "productId": "1000006915",
-          "url": "https://magnit.ru/product/1000006915-tvorog_5_0_2kg_folga_tbilisskiy_msz_8",
-          "unitPriceRub": 474.95,
+          "title": "Творог мягкий без сахара с высоким содержанием белка Домик в Деревне 5% 150г",
+          "productId": "8000030462",
+          "url": "https://magnit.ru/product/8000030462-domik_v_derevne_tvorog_myagkiy_5_150g_pl_van",
+          "unitPriceRub": 311.93,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.2
+          "packageQuantity": 0.15
         },
         "auchan": {
           "price": 69.99,
@@ -893,7 +893,7 @@
       "unitLabel": "уп. 1кг",
       "prices": {
         "pyaterochka": 1119.0,
-        "magnit": 939.99,
+        "magnit": 249.99,
         "auchan": 1149.99
       },
       "offers": {
@@ -909,15 +909,15 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 939.99,
+          "price": 249.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Говядина лопаточная часть без кости крупнокусковая (за 1кг)",
-          "productId": "1149990003",
-          "url": "https://magnit.ru/product/1149990003-k_k_lopatochnaya_chast_govyadiny_b_k_okhl_sp_gm",
-          "unitPriceRub": 939.99,
+          "title": "Чевапчичи Мираторг из говядины 300г",
+          "productId": "1000175220",
+          "url": "https://magnit.ru/product/1000175220-miratorg_chevapchichi_iz_govyad_0_3kg_mgs_myasn_pr_bryanskaya_mk_4",
+          "unitPriceRub": 833.3,
           "unitPriceUnit": "kg",
-          "packageQuantity": 1.0
+          "packageQuantity": 0.3
         },
         "auchan": {
           "price": 1149.99,
@@ -1063,7 +1063,7 @@
       "unitLabel": "уп. 1кг",
       "prices": {
         "pyaterochka": 36.99,
-        "magnit": 78.59
+        "magnit": 69.99
       },
       "offers": {
         "pyaterochka": {
@@ -1078,13 +1078,13 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 78.59,
+          "price": 69.99,
           "priceKind": "regular",
           "isComparable": true,
           "title": "Морковь мытая (за 1кг)",
           "productId": "8000114060",
           "url": "https://magnit.ru/product/8000114060-morkov_mytaya_1kg_bf_",
-          "unitPriceRub": 78.59,
+          "unitPriceRub": 69.99,
           "unitPriceUnit": "kg",
           "packageQuantity": 1.0
         }
@@ -1097,7 +1097,7 @@
       "unitLabel": "уп. 500г",
       "prices": {
         "pyaterochka": 309.99,
-        "magnit": 121.49,
+        "magnit": 146.49,
         "auchan": 234.99
       },
       "offers": {
@@ -1113,13 +1113,13 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 121.49,
+          "price": 146.49,
           "priceKind": "regular",
           "isComparable": true,
           "title": "Огурцы среднеплодные (за 500г)",
           "productId": "3412110001",
           "url": "https://magnit.ru/product/3412110001-ogurtsy_gladkie",
-          "unitPriceRub": 242.98,
+          "unitPriceRub": 292.98,
           "unitPriceUnit": "kg",
           "packageQuantity": 0.5
         },
@@ -1185,7 +1185,7 @@
   ],
   "storeUpdatedAt": {
     "pyaterochka": "2026-12-23T10:31:23Z",
-    "magnit": "2026-12-23T11:17:34Z",
+    "magnit": "2026-12-24T03:38:45Z",
     "auchan": "2026-12-23T10:31:23Z"
   }
 }
