@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T08:19:47Z",
+  "updatedAt": "2026-12-25T11:44:55Z",
   "currency": "RUB",
   "stores": [
     {
@@ -20,9 +20,9 @@
     }
   ],
   "coverage": {
-    "productsTotal": 28,
-    "productsWithPrices": 27,
-    "offersTotal": 67,
+    "productsTotal": 48,
+    "productsWithPrices": 47,
+    "offersTotal": 121,
     "storesTotal": 3
   },
   "products": [
@@ -1105,6 +1105,854 @@
           "unitPriceRub": 49.99,
           "unitPriceUnit": "kg",
           "packageQuantity": 2.0
+        }
+      }
+    },
+    {
+      "id": "pollock",
+      "name": "Минтай",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 308.99,
+        "magnit": 249.99,
+        "auchan": 319.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 308.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Минтай Красная цена замороженный без головы (за кг)",
+          "productId": "3645777",
+          "url": "https://5ka.ru/product/--3645777/",
+          "unitPriceRub": 308.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 249.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Минтай Моя цена 800г",
+          "productId": "1000239569",
+          "url": "https://magnit.ru/product/1000239569-mintay_800g",
+          "unitPriceRub": 312.49,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.8
+        },
+        "auchan": {
+          "price": 319.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Минтай замороженый «Каждый день» без головы ~ 1,2 кг, вес",
+          "productId": "kdmintay_bg_ves",
+          "url": "https://www.auchan.ru/product/kdmintay_bg_ves/",
+          "unitPriceRub": 266.66,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.2
+        }
+      }
+    },
+    {
+      "id": "lentils",
+      "name": "Чечевица",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 109.99,
+        "auchan": 109.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 109.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Чечевица Global Village красная (450 г)",
+          "productId": "4002383",
+          "url": "https://5ka.ru/product/--4002383/",
+          "unitPriceRub": 244.42,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.45
+        },
+        "auchan": {
+          "price": 109.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Чечевица красная АШАН Красная птица, 500 г",
+          "productId": "chechevica-krasnaya-ptica-ashan-krasnaya-500-g",
+          "url": "https://www.auchan.ru/product/chechevica-krasnaya-ptica-ashan-krasnaya-500-g/",
+          "unitPriceRub": 219.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        }
+      }
+    },
+    {
+      "id": "chickpeas",
+      "name": "Нут",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 93.99,
+        "auchan": 99.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 93.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Нут Global Village (450 г)",
+          "productId": "4354745",
+          "url": "https://5ka.ru/product/--4354745/",
+          "unitPriceRub": 208.87,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.45
+        },
+        "auchan": {
+          "price": 99.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Нут АШАН Красная птица Аргентина, 500 г",
+          "productId": "nut-krasnaya-ptica-500-g",
+          "url": "https://www.auchan.ru/product/nut-krasnaya-ptica-500-g/",
+          "unitPriceRub": 199.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        }
+      }
+    },
+    {
+      "id": "cabbage",
+      "name": "Капуста белокочанная",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 41.99,
+        "auchan": 33.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 41.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Капуста белокочанная (за кг)",
+          "productId": "198",
+          "url": "https://5ka.ru/product/--198/",
+          "unitPriceRub": 41.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "auchan": {
+          "price": 33.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Социальный товар Капуста белокочанная, вес (за 1 кг)",
+          "productId": "kapusta_bk_ves",
+          "url": "https://www.auchan.ru/product/kapusta_bk_ves/",
+          "unitPriceRub": 33.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "onion",
+      "name": "Лук репчатый",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 58.99,
+        "magnit": 18.89,
+        "auchan": 55.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 58.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Лук-репка Красная цена в сетке (за кг)",
+          "productId": "2139003",
+          "url": "https://5ka.ru/product/--2139003/",
+          "unitPriceRub": 58.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 18.89,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Лук репчатый (за 700г)",
+          "productId": "9072651204",
+          "url": "https://magnit.ru/product/9072651204-luk_repchatyy",
+          "unitPriceRub": 26.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.7
+        },
+        "auchan": {
+          "price": 55.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Социальный товар Лук репчатый, ~ 1,3 кг",
+          "productId": "luk_repchatyy_ves_fas",
+          "url": "https://www.auchan.ru/product/luk_repchatyy_ves_fas/",
+          "unitPriceRub": 43.07,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.3
+        }
+      }
+    },
+    {
+      "id": "bell_pepper",
+      "name": "Перец болгарский",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 356.99,
+        "magnit": 219.99,
+        "auchan": 259.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 356.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Перец красный сладкий (за кг)",
+          "productId": "43347",
+          "url": "https://5ka.ru/product/--43347/",
+          "unitPriceRub": 356.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 219.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Перец красный (за 550г)",
+          "productId": "1444282020",
+          "url": "https://magnit.ru/product/1444282020-perets_krasnyy",
+          "unitPriceRub": 399.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.55
+        },
+        "auchan": {
+          "price": 259.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Перец красный, вес (за 1 кг)",
+          "productId": "perec_krasnyy_ves",
+          "url": "https://www.auchan.ru/product/perec_krasnyy_ves/",
+          "unitPriceRub": 259.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "zucchini",
+      "name": "Кабачки",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 359.99,
+        "magnit": 130.19,
+        "auchan": 349.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 359.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Кабачки (за кг)",
+          "productId": "3965",
+          "url": "https://5ka.ru/product/--3965/",
+          "unitPriceRub": 359.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 130.19,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Кабачки (за 700г)",
+          "productId": "3412080003",
+          "url": "https://magnit.ru/product/3412080003-kabachki",
+          "unitPriceRub": 185.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.7
+        },
+        "auchan": {
+          "price": 349.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Кабачки, вес (за 1 кг)",
+          "productId": "kabachki_kg_ves",
+          "url": "https://www.auchan.ru/product/kabachki_kg_ves/",
+          "unitPriceRub": 349.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "champignons",
+      "name": "Шампиньоны",
+      "unit": 400,
+      "unitLabel": "уп. 400г",
+      "prices": {
+        "pyaterochka": 169.99,
+        "magnit": 159.96,
+        "auchan": 229.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 169.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Шампиньоны Global Village резаные быстрозамороженные (400 г)",
+          "productId": "4443636",
+          "url": "https://5ka.ru/product/--4443636/",
+          "unitPriceRub": 424.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
+        },
+        "magnit": {
+          "price": 159.96,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Шампиньоны М Свежесть (за 400г)",
+          "productId": "3024150001",
+          "url": "https://magnit.ru/product/3024150001-griby_shampinony_1kg",
+          "unitPriceRub": 399.9,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
+        },
+        "auchan": {
+          "price": 229.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Грибы шампиньоны «Каждый день» нарезанные замороженные, ~ 500 г (за 1 кг)",
+          "productId": "kd-shampinony-rezan-zam-ves-2",
+          "url": "https://www.auchan.ru/product/kd-shampinony-rezan-zam-ves-2/",
+          "unitPriceRub": 229.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "beets",
+      "name": "Свёкла",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 44.99,
+        "magnit": 109.99,
+        "auchan": 109.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 44.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Свекла (за кг)",
+          "productId": "88570",
+          "url": "https://5ka.ru/product/--88570/",
+          "unitPriceRub": 44.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 109.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Свекла отварная соломкой 500г",
+          "productId": "1000164859",
+          "url": "https://magnit.ru/product/1000164859-svekla_otvarnaya_solomkoy_500g",
+          "unitPriceRub": 219.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        },
+        "auchan": {
+          "price": 109.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Свекла вареная АШАН Красная птица очищенная, 500 г",
+          "productId": "kp-svekla-varenaya-ochishch-500g",
+          "url": "https://www.auchan.ru/product/kp-svekla-varenaya-ochishch-500g/",
+          "unitPriceRub": 219.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        }
+      }
+    },
+    {
+      "id": "garlic",
+      "name": "Чеснок",
+      "unit": 100,
+      "unitLabel": "уп. 100г",
+      "prices": {
+        "pyaterochka": 349.99,
+        "magnit": 41.99,
+        "auchan": 329.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 349.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Чеснок (за кг)",
+          "productId": "53480",
+          "url": "https://5ka.ru/product/--53480/",
+          "unitPriceRub": 349.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 41.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Чеснок (за 100г)",
+          "productId": "3412060011",
+          "url": "https://magnit.ru/product/3412060011-chesnok",
+          "unitPriceRub": 419.9,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.1
+        },
+        "auchan": {
+          "price": 329.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Чеснок, вес (за 1 кг)",
+          "productId": "chesnok_ves",
+          "url": "https://www.auchan.ru/product/chesnok_ves/",
+          "unitPriceRub": 329.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "kefir",
+      "name": "Кефир 2.5%",
+      "unit": 1000,
+      "unitLabel": "уп. 1л",
+      "prices": {
+        "pyaterochka": 109.99,
+        "auchan": 84.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 109.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Кефир Сарафаново детский 2.5% БЗМЖ (930 мл)",
+          "productId": "3683337",
+          "url": "https://5ka.ru/product/--3683337/",
+          "unitPriceRub": 118.27,
+          "unitPriceUnit": "l",
+          "packageQuantity": 0.93
+        },
+        "auchan": {
+          "price": 84.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Кефир «Лакомо» 2,5% ГОСТ БЗМЖ, 900 г",
+          "productId": "lakomo-kefir-2-5-900g-pet-bzm",
+          "url": "https://www.auchan.ru/product/lakomo-kefir-2-5-900g-pet-bzm/",
+          "unitPriceRub": 94.43,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.9
+        }
+      }
+    },
+    {
+      "id": "sour_cream",
+      "name": "Сметана 15%",
+      "unit": 300,
+      "unitLabel": "уп. 300г",
+      "prices": {
+        "pyaterochka": 79.99,
+        "magnit": 93.99,
+        "auchan": 75.98
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 79.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Сметана Станция Молочная 15% БЗМЖ (300 г)",
+          "productId": "4025408",
+          "url": "https://5ka.ru/product/--4025408/",
+          "unitPriceRub": 266.63,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.3
+        },
+        "magnit": {
+          "price": 93.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Сметана Домик в Деревне 15% 300г",
+          "productId": "1000237597",
+          "url": "https://magnit.ru/product/1000237597-smetana_domik_v_derevne_15_300g",
+          "unitPriceRub": 313.3,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.3
+        },
+        "auchan": {
+          "price": 75.98,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Сметана «Каждый день» 15% БЗМЖ, 300 г",
+          "productId": "kd-smetana-kd-15-300g-bzmzh",
+          "url": "https://www.auchan.ru/product/kd-smetana-kd-15-300g-bzmzh/",
+          "unitPriceRub": 253.27,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.3
+        }
+      }
+    },
+    {
+      "id": "butter",
+      "name": "Масло сливочное 82.5%",
+      "unit": 180,
+      "unitLabel": "уп. 180г",
+      "prices": {
+        "pyaterochka": 169.99,
+        "magnit": 159.99,
+        "auchan": 154.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 169.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Масло сладкосливочное Северная Долина Традиционное 82.5% БЗМЖ (180 мл)",
+          "productId": "4129436",
+          "url": "https://5ka.ru/product/--4129436/",
+          "unitPriceRub": 944.39,
+          "unitPriceUnit": "l",
+          "packageQuantity": 0.18
+        },
+        "magnit": {
+          "price": 159.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Масло сливочное ЭкоНива 82.5% 180г",
+          "productId": "1000378038",
+          "url": "https://magnit.ru/product/1000378038-ekoniva_malslo_slivochnoe_moloko_korove_tverdoe_82_50_180g_folga_ooo_td_ekoniva_molochnye_produkty_1",
+          "unitPriceRub": 888.83,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.18
+        },
+        "auchan": {
+          "price": 154.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Масло сливочное «Княгинино» Княгининское молоко Традиционное высший сорт брикет 82,5% ГОСТ БЗМЖ, 180 г",
+          "productId": "maslo-tradicionnoe-82-5-180g-3",
+          "url": "https://www.auchan.ru/product/maslo-tradicionnoe-82-5-180g-3/",
+          "unitPriceRub": 861.06,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.18
+        }
+      }
+    },
+    {
+      "id": "cheese",
+      "name": "Сыр Российский",
+      "unit": 200,
+      "unitLabel": "уп. 200г",
+      "prices": {
+        "pyaterochka": 149.99,
+        "auchan": 149.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 149.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Сыр Выручай Российский полутвёрдый нарезка слайсы 45% (150 г)",
+          "productId": "78037329",
+          "url": "https://5ka.ru/product/--78037329/",
+          "unitPriceRub": 999.93,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.15
+        },
+        "auchan": {
+          "price": 149.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Сыр полутвердый Российский новый «Каждый день» брикет 45% БЗМЖ, 200 г",
+          "productId": "kd-syr-rossiys-45-200gr-bzmzh",
+          "url": "https://www.auchan.ru/product/kd-syr-rossiys-45-200gr-bzmzh/",
+          "unitPriceRub": 749.95,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.2
+        }
+      }
+    },
+    {
+      "id": "walnuts",
+      "name": "Грецкий орех",
+      "unit": 100,
+      "unitLabel": "уп. 100г",
+      "prices": {
+        "pyaterochka": 129.99,
+        "magnit": 279.98,
+        "auchan": 799.98
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 129.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Орех Красная цена грецкий (за 100 г)",
+          "productId": "3455568",
+          "url": "https://5ka.ru/product/--3455568/",
+          "unitPriceRub": 1299.9,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.1
+        },
+        "magnit": {
+          "price": 279.98,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Орехи грецкие очищенные (за 200г)",
+          "productId": "1000484953",
+          "url": "https://magnit.ru/product/1000484953-orekh_gretskiy_ochishchennyy_v",
+          "unitPriceRub": 1399.9,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.2
+        },
+        "auchan": {
+          "price": 799.98,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Грецкий орех «Каждый день», 750 г",
+          "productId": "kd-greckiy-oreh-750gr",
+          "url": "https://www.auchan.ru/product/kd-greckiy-oreh-750gr/",
+          "unitPriceRub": 1066.64,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.75
+        }
+      }
+    },
+    {
+      "id": "orange",
+      "name": "Апельсины",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 139.99,
+        "magnit": 269.98,
+        "auchan": 189.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 139.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Апельсины (за кг)",
+          "productId": "60526",
+          "url": "https://5ka.ru/product/--60526/",
+          "unitPriceRub": 139.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 269.98,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Апельсины отборные M Свежесть (за 1.50кг)",
+          "productId": "2400000140",
+          "url": "https://magnit.ru/product/2400000140-apelsiny_otbornye_fasovannye_tsena_za_1kg",
+          "unitPriceRub": 179.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.5
+        },
+        "auchan": {
+          "price": 189.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Апельсины, вес (за 1 кг)",
+          "productId": "apelsiny_ves",
+          "url": "https://www.auchan.ru/product/apelsiny_ves/",
+          "unitPriceRub": 189.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "millet",
+      "name": "Пшено",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {
+        "pyaterochka": 31.99,
+        "magnit": 31.09,
+        "auchan": 36.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 31.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Пшено шлифованное 1 сорт (900 г)",
+          "productId": "3231330",
+          "url": "https://5ka.ru/product/--3231330/",
+          "unitPriceRub": 35.54,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.9
+        },
+        "magnit": {
+          "price": 31.09,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Крупа Пшено 800г",
+          "productId": "3139480009",
+          "url": "https://magnit.ru/product/3139480009-krupa_psheno_1s_fas_800g_6",
+          "unitPriceRub": 38.86,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.8
+        },
+        "auchan": {
+          "price": 36.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Пшено «Каждый день», 1 кг",
+          "productId": "kd-psheno-1000g",
+          "url": "https://www.auchan.ru/product/kd-psheno-1000g/",
+          "unitPriceRub": 36.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "bulgur",
+      "name": "Булгур",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {
+        "pyaterochka": 89.99,
+        "magnit": 159.99,
+        "auchan": 99.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 89.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Булгур Global Village (450 г)",
+          "productId": "4003803",
+          "url": "https://5ka.ru/product/--4003803/",
+          "unitPriceRub": 199.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.45
+        },
+        "magnit": {
+          "price": 159.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Булгур Увелка 5пак*80г",
+          "productId": "1000302951",
+          "url": "https://magnit.ru/product/1000302951-uvelka_krupa_pshenichnaya_918_pshenichnaya_400g_kartonnaya_upakovka_ooo_resurs_6",
+          "unitPriceRub": 1999.88,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.08
+        },
+        "auchan": {
+          "price": 99.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Булгур пшеничный АШАН Красная птица Марокко, 500 г",
+          "productId": "bulgur-auchan-krasnaya-ptica-500-g",
+          "url": "https://www.auchan.ru/product/bulgur-auchan-krasnaya-ptica-500-g/",
+          "unitPriceRub": 199.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        }
+      }
+    },
+    {
+      "id": "sunflower_oil",
+      "name": "Масло подсолнечное",
+      "unit": 1000,
+      "unitLabel": "уп. 1л",
+      "prices": {
+        "pyaterochka": 99.99,
+        "magnit": 119.99,
+        "auchan": 139.99
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 99.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Масло Красная цена подсолнечное рафинированное (900 мл)",
+          "productId": "3387522",
+          "url": "https://5ka.ru/product/--3387522/",
+          "unitPriceRub": 111.1,
+          "unitPriceUnit": "l",
+          "packageQuantity": 0.9
+        },
+        "magnit": {
+          "price": 119.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Масло подсолнечное Mr. Ricco 1л",
+          "productId": "1000191320",
+          "url": "https://magnit.ru/product/1000191320-maslo_podsolnechnoe_mr_ricco_rafinirovannoe_dezodorirovannoe_1l",
+          "unitPriceRub": 119.99,
+          "unitPriceUnit": "l",
+          "packageQuantity": 1.0
+        },
+        "auchan": {
+          "price": 139.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Масло подсолнечное АШАН Красная птица рафинированное дезодорированное вымороженное, 1 л",
+          "productId": "kp-maslo-podsolnechn-r-d-1l",
+          "url": "https://www.auchan.ru/product/kp-maslo-podsolnechn-r-d-1l/",
+          "unitPriceRub": 139.99,
+          "unitPriceUnit": "l",
+          "packageQuantity": 1.0
+        }
+      }
+    },
+    {
+      "id": "green_beans",
+      "name": "Фасоль стручковая",
+      "unit": 400,
+      "unitLabel": "уп. 400г",
+      "prices": {
+        "pyaterochka": 159.99,
+        "auchan": 79.98
+      },
+      "offers": {
+        "pyaterochka": {
+          "price": 159.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Фасоль Global Village стручковая замороженная (400 г)",
+          "productId": "3228659",
+          "url": "https://5ka.ru/product/--3228659/",
+          "unitPriceRub": 399.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
+        },
+        "auchan": {
+          "price": 79.98,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Фасоль стручковая зеленая «Каждый день» резаная замороженная, 400 г",
+          "productId": "kdfasol_zelen_rezan400g",
+          "url": "https://www.auchan.ru/product/kdfasol_zelen_rezan400g/",
+          "unitPriceRub": 199.95,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
         }
       }
     }

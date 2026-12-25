@@ -20,7 +20,7 @@
     }
   ],
   "coverage": {
-    "productsTotal": 28,
+    "productsTotal": 48,
     "productsWithPrices": 28,
     "offersTotal": 74,
     "storesTotal": 3
@@ -1193,6 +1193,166 @@
           "packageQuantity": 2.0
         }
       }
+    },
+    {
+      "id": "pollock",
+      "name": "Минтай",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "lentils",
+      "name": "Чечевица",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "chickpeas",
+      "name": "Нут",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "cabbage",
+      "name": "Капуста белокочанная",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "onion",
+      "name": "Лук репчатый",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "bell_pepper",
+      "name": "Перец болгарский",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "zucchini",
+      "name": "Кабачки",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "champignons",
+      "name": "Шампиньоны",
+      "unit": 400,
+      "unitLabel": "уп. 400г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "beets",
+      "name": "Свёкла",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "garlic",
+      "name": "Чеснок",
+      "unit": 100,
+      "unitLabel": "уп. 100г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "kefir",
+      "name": "Кефир 2.5%",
+      "unit": 1000,
+      "unitLabel": "уп. 1л",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "sour_cream",
+      "name": "Сметана 15%",
+      "unit": 300,
+      "unitLabel": "уп. 300г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "butter",
+      "name": "Масло сливочное 82.5%",
+      "unit": 180,
+      "unitLabel": "уп. 180г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "cheese",
+      "name": "Сыр Российский",
+      "unit": 200,
+      "unitLabel": "уп. 200г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "walnuts",
+      "name": "Грецкий орех",
+      "unit": 100,
+      "unitLabel": "уп. 100г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "orange",
+      "name": "Апельсины",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "millet",
+      "name": "Пшено",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "bulgur",
+      "name": "Булгур",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "sunflower_oil",
+      "name": "Масло подсолнечное",
+      "unit": 1000,
+      "unitLabel": "уп. 1л",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "green_beans",
+      "name": "Фасоль стручковая",
+      "unit": 400,
+      "unitLabel": "уп. 400г",
+      "prices": {},
+      "offers": {}
     }
   ],
   "storeUpdatedAt": {
