@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-24T03:38:45Z",
+  "updatedAt": "2026-12-25T03:38:44Z",
   "currency": "RUB",
   "stores": [
     {
@@ -22,7 +22,7 @@
   "coverage": {
     "productsTotal": 28,
     "productsWithPrices": 28,
-    "offersTotal": 73,
+    "offersTotal": 74,
     "storesTotal": 3
   },
   "products": [
@@ -606,7 +606,8 @@
       "unit": 1000,
       "unitLabel": "уп. 1кг",
       "prices": {
-        "auchan": 149.99
+        "auchan": 149.99,
+        "magnit": 119.99
       },
       "offers": {
         "auchan": {
@@ -619,6 +620,17 @@
           "unitPriceRub": 149.99,
           "unitPriceUnit": "kg",
           "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 119.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Бананы мини (за 400г)",
+          "productId": "1444282057",
+          "url": "https://magnit.ru/product/1444282057-banany_mini_1kg",
+          "unitPriceRub": 299.97,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
         }
       }
     },
@@ -675,7 +687,7 @@
       "unitLabel": "уп. 1кг",
       "prices": {
         "pyaterochka": 79.99,
-        "magnit": 113.98,
+        "magnit": 87.03,
         "auchan": 109.99
       },
       "offers": {
@@ -691,15 +703,15 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 113.98,
+          "price": 87.03,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Яблоки красные (за 1.20кг)",
-          "productId": "8000020105",
-          "url": "https://magnit.ru/product/8000020105-yabloki_krasnye_fasovannye_1kg",
-          "unitPriceRub": 94.98,
+          "title": "Яблоки Гренни Смит (за 800г)",
+          "productId": "3414400005",
+          "url": "https://magnit.ru/product/3414400005-yabloki_grenni_smit",
+          "unitPriceRub": 108.79,
           "unitPriceUnit": "kg",
-          "packageQuantity": 1.2
+          "packageQuantity": 0.8
         },
         "auchan": {
           "price": 109.99,
@@ -767,7 +779,7 @@
       "unitLabel": "уп. 500г",
       "prices": {
         "pyaterochka": 719.99,
-        "magnit": 179.99,
+        "magnit": 119.99,
         "auchan": 114.99
       },
       "offers": {
@@ -783,15 +795,15 @@
           "packageQuantity": 0.5
         },
         "magnit": {
-          "price": 179.99,
+          "price": 119.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Натуральный мёд Цветочный Разнотравье Premiere Of Taste 320г",
-          "productId": "8000050427",
-          "url": "https://magnit.ru/product/8000050427-premiere_of_taste_med_nat_tsvetochnyy_raznotrave_320g_st_ban",
-          "unitPriceRub": 562.47,
+          "title": "Мед Фитнес Частная пасека 230г",
+          "productId": "1000454818",
+          "url": "https://magnit.ru/product/1000454818-chastnaya_paseka_med_fitnes_230g_st_ban",
+          "unitPriceRub": 521.7,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.32
+          "packageQuantity": 0.23
         },
         "auchan": {
           "price": 114.99,
@@ -1097,7 +1109,7 @@
       "unitLabel": "уп. 500г",
       "prices": {
         "pyaterochka": 309.99,
-        "magnit": 146.49,
+        "magnit": 269.99,
         "auchan": 234.99
       },
       "offers": {
@@ -1113,15 +1125,15 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 146.49,
+          "price": 269.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Огурцы среднеплодные (за 500г)",
-          "productId": "3412110001",
-          "url": "https://magnit.ru/product/3412110001-ogurtsy_gladkie",
-          "unitPriceRub": 292.98,
+          "title": "Огурцы гладкие M Свежесть 600г",
+          "productId": "1000172627",
+          "url": "https://magnit.ru/product/1000172627-ogurtsy_gladkie_600g",
+          "unitPriceRub": 449.98,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.5
+          "packageQuantity": 0.6
         },
         "auchan": {
           "price": 234.99,
@@ -1185,7 +1197,7 @@
   ],
   "storeUpdatedAt": {
     "pyaterochka": "2026-12-23T10:31:23Z",
-    "magnit": "2026-12-24T03:38:45Z",
+    "magnit": "2026-12-25T03:38:44Z",
     "auchan": "2026-12-23T10:31:23Z"
   }
 }
