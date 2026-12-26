@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T03:38:44Z",
+  "updatedAt": "2026-12-26T03:33:06Z",
   "currency": "RUB",
   "stores": [
     {
@@ -21,8 +21,8 @@
   ],
   "coverage": {
     "productsTotal": 48,
-    "productsWithPrices": 28,
-    "offersTotal": 74,
+    "productsWithPrices": 46,
+    "offersTotal": 92,
     "storesTotal": 3
   },
   "products": [
@@ -572,20 +572,20 @@
       "unit": 200,
       "unitLabel": "уп. 200г",
       "prices": {
-        "magnit": 46.79,
+        "magnit": 46.69,
         "auchan": 69.99
       },
       "offers": {
         "magnit": {
-          "price": 46.79,
+          "price": 46.69,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Творог мягкий без сахара с высоким содержанием белка Домик в Деревне 5% 150г",
-          "productId": "8000030462",
-          "url": "https://magnit.ru/product/8000030462-domik_v_derevne_tvorog_myagkiy_5_150g_pl_van",
-          "unitPriceRub": 311.93,
+          "title": "Творог Нежный Савушкин 5% 125г",
+          "productId": "1079990193",
+          "url": "https://magnit.ru/product/1079990193-tvorog_savushkin_nezhnyy_myagkiy_5_125g",
+          "unitPriceRub": 373.52,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.15
+          "packageQuantity": 0.125
         },
         "auchan": {
           "price": 69.99,
@@ -606,8 +606,7 @@
       "unit": 1000,
       "unitLabel": "уп. 1кг",
       "prices": {
-        "auchan": 149.99,
-        "magnit": 119.99
+        "auchan": 149.99
       },
       "offers": {
         "auchan": {
@@ -620,17 +619,6 @@
           "unitPriceRub": 149.99,
           "unitPriceUnit": "kg",
           "packageQuantity": 1.0
-        },
-        "magnit": {
-          "price": 119.99,
-          "priceKind": "regular",
-          "isComparable": true,
-          "title": "Бананы мини (за 400г)",
-          "productId": "1444282057",
-          "url": "https://magnit.ru/product/1444282057-banany_mini_1kg",
-          "unitPriceRub": 299.97,
-          "unitPriceUnit": "kg",
-          "packageQuantity": 0.4
         }
       }
     },
@@ -641,7 +629,7 @@
       "unitLabel": "уп. 500г",
       "prices": {
         "pyaterochka": 62.99,
-        "magnit": 133.99,
+        "magnit": 119.99,
         "auchan": 69.99
       },
       "offers": {
@@ -657,15 +645,15 @@
           "packageQuantity": 0.26
         },
         "magnit": {
-          "price": 133.99,
+          "price": 119.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Йогурт Платье в горошек классический термостатный 2.5% 700г",
-          "productId": "1000560069",
-          "url": "https://magnit.ru/product/1000560069-plate_v_goroshek_yogurt_klassich_term_2_5_700g_pl_ved",
-          "unitPriceRub": 191.41,
+          "title": "Йогурт Платье в горошек классический 2.5% 900г",
+          "productId": "1000304500",
+          "url": "https://magnit.ru/product/1000304500-plate_v_goroshek_yogurt_klas_2_5_900g_pl_but",
+          "unitPriceRub": 133.32,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.7
+          "packageQuantity": 0.9
         },
         "auchan": {
           "price": 69.99,
@@ -950,7 +938,8 @@
       "unit": 500,
       "unitLabel": "уп. 500г",
       "prices": {
-        "pyaterochka": 439.99
+        "pyaterochka": 439.99,
+        "magnit": 57.99
       },
       "offers": {
         "pyaterochka": {
@@ -963,6 +952,17 @@
           "unitPriceRub": 879.98,
           "unitPriceUnit": "kg",
           "packageQuantity": 0.5
+        },
+        "magnit": {
+          "price": 57.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Макароны Makfa Перья 450г",
+          "productId": "1319600012",
+          "url": "https://magnit.ru/product/1319600012-makarony_makfa_perya_lyubitelskie_450g",
+          "unitPriceRub": 128.87,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.45
         }
       }
     },
@@ -973,7 +973,7 @@
       "unitLabel": "уп. 1кг",
       "prices": {
         "pyaterochka": 939.99,
-        "magnit": 169.99,
+        "magnit": 28.39,
         "auchan": 109.99
       },
       "offers": {
@@ -989,15 +989,15 @@
           "packageQuantity": 5.0
         },
         "magnit": {
-          "price": 169.99,
+          "price": 28.39,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Рис Краснодарский белый круглозерный Националь 900г",
-          "productId": "2400008529",
-          "url": "https://magnit.ru/product/2400008529-ris_kruglozernyy_natsional_krasnodarskiy_900g",
-          "unitPriceRub": 188.88,
+          "title": "Рис Круглый Фасованный 800г",
+          "productId": "3152910003",
+          "url": "https://magnit.ru/product/3152910003-ris-kruglyy-fasovannyy-800g",
+          "unitPriceRub": 35.49,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.9
+          "packageQuantity": 0.8
         },
         "auchan": {
           "price": 109.99,
@@ -1199,24 +1199,66 @@
       "name": "Минтай",
       "unit": 1000,
       "unitLabel": "уп. 1кг",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 351.98
+      },
+      "offers": {
+        "magnit": {
+          "price": 351.98,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Минтай Моя цена свежемороженный (за 1.10кг)",
+          "productId": "2270400058",
+          "url": "https://magnit.ru/product/2270400058-mintay_s_m_poli_up_ves_10",
+          "unitPriceRub": 319.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.1
+        }
+      }
     },
     {
       "id": "lentils",
       "name": "Чечевица",
       "unit": 500,
       "unitLabel": "уп. 500г",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 149.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 149.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Микс гороха и чечевицы Националь 250г",
+          "productId": "8000139063",
+          "url": "https://magnit.ru/product/8000139063-natsional_miks_gorokha_i_chechevitsy_250g_k_up",
+          "unitPriceRub": 599.96,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.25
+        }
+      }
     },
     {
       "id": "chickpeas",
       "name": "Нут",
       "unit": 500,
       "unitLabel": "уп. 500г",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 185.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 185.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Паштет Argeta Veggie из нута 95г",
+          "productId": "1000563429",
+          "url": "https://magnit.ru/product/1000563429-argeta_veggie_pashtet_iz_nuta_95g_zh_b",
+          "unitPriceRub": 1957.79,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.095
+        }
+      }
     },
     {
       "id": "cabbage",
@@ -1231,104 +1273,286 @@
       "name": "Лук репчатый",
       "unit": 1000,
       "unitLabel": "уп. 1кг",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 56.74
+      },
+      "offers": {
+        "magnit": {
+          "price": 56.74,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Лук репчатый (за 1.20кг)",
+          "productId": "3413351102",
+          "url": "https://magnit.ru/product/3413351102-luk_repchatyy_fasovannyy_1kg",
+          "unitPriceRub": 47.28,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.2
+        }
+      }
     },
     {
       "id": "bell_pepper",
       "name": "Перец болгарский",
       "unit": 1000,
       "unitLabel": "уп. 1кг",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 116.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 116.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Перец сладкий красный (за 300г)",
+          "productId": "1000152218",
+          "url": "https://magnit.ru/product/1000152218-perets_sladkiy_krasnyy_tsena_za_kg_10",
+          "unitPriceRub": 389.97,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.3
+        }
+      }
     },
     {
       "id": "zucchini",
       "name": "Кабачки",
       "unit": 1000,
       "unitLabel": "уп. 1кг",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 314.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 314.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Кабачки (за 700г)",
+          "productId": "3412080003",
+          "url": "https://magnit.ru/product/3412080003-kabachki",
+          "unitPriceRub": 449.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.7
+        }
+      }
     },
     {
       "id": "champignons",
       "name": "Шампиньоны",
       "unit": 400,
       "unitLabel": "уп. 400г",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 123.96
+      },
+      "offers": {
+        "magnit": {
+          "price": 123.96,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Шампиньоны М Свежесть (за 400г)",
+          "productId": "3024150001",
+          "url": "https://magnit.ru/product/3024150001-griby_shampinony_1kg",
+          "unitPriceRub": 309.9,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
+        }
+      }
     },
     {
       "id": "beets",
       "name": "Свёкла",
       "unit": 1000,
       "unitLabel": "уп. 1кг",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 99.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 99.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Свекла мытая 1кг",
+          "productId": "1445100177",
+          "url": "https://magnit.ru/product/1445100177-svekla_mytaya_fasovannaya_1upak",
+          "unitPriceRub": 99.99,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 1.0
+        }
+      }
     },
     {
       "id": "garlic",
       "name": "Чеснок",
       "unit": 100,
       "unitLabel": "уп. 100г",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 44.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 44.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Чеснок (за 100г)",
+          "productId": "3412060011",
+          "url": "https://magnit.ru/product/3412060011-chesnok",
+          "unitPriceRub": 449.9,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.1
+        }
+      }
     },
     {
       "id": "kefir",
       "name": "Кефир 2.5%",
       "unit": 1000,
       "unitLabel": "уп. 1л",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 83.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 83.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Кефир Здоровье из Предгорья 2.5% 900г",
+          "productId": "1000125943",
+          "url": "https://magnit.ru/product/1000125943-zdorove_iz_predgorya_kefir_2_5_900g_f_p_abinskiy_mz_10",
+          "unitPriceRub": 93.32,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.9
+        }
+      }
     },
     {
       "id": "sour_cream",
       "name": "Сметана 15%",
       "unit": 300,
       "unitLabel": "уп. 300г",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 79.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 79.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Сметана Платье в Горошек 15% 300г",
+          "productId": "8000099169",
+          "url": "https://magnit.ru/product/8000099169-plate_v_goroshek_smetana_15_300g_pl_st",
+          "unitPriceRub": 266.63,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.3
+        }
+      }
     },
     {
       "id": "butter",
       "name": "Масло сливочное 82.5%",
       "unit": 180,
       "unitLabel": "уп. 180г",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 296.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 296.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Масло сливочное Кубаньрус-молоко Традиционное 82.5% 450г",
+          "productId": "1000529056",
+          "url": "https://magnit.ru/product/1000529056-kubanrus_moloko_maslo_slivochnoe_traditsionnoe_82_5_450g",
+          "unitPriceRub": 659.98,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.45
+        }
+      }
     },
     {
       "id": "cheese",
       "name": "Сыр Российский",
       "unit": 200,
       "unitLabel": "уп. 200г",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 149.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 149.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Сыр Николаевские сыроварни Российский 50% 180г",
+          "productId": "1000531310",
+          "url": "https://magnit.ru/product/1000531310-nikolaevskie_syrovarni_syr_rossiyskiy_50_180g",
+          "unitPriceRub": 833.28,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.18
+        }
+      }
     },
     {
       "id": "walnuts",
       "name": "Грецкий орех",
       "unit": 100,
       "unitLabel": "уп. 100г",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 149.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 149.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Грецкий орех Восточный Гость 130г",
+          "productId": "1000300793",
+          "url": "https://magnit.ru/product/1000300793-vostochnyy_gost_gretskiy_orekh_150_g_floupak_td_kholding_6",
+          "unitPriceRub": 1153.77,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.13
+        }
+      }
     },
     {
       "id": "orange",
       "name": "Апельсины",
       "unit": 1000,
       "unitLabel": "уп. 1кг",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 29.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 29.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Мороженое Жаропонижающее Фруктовый лёд яблочный со вкусом апельсина 70г",
+          "productId": "1000493080",
+          "url": "https://magnit.ru/product/1000493080-zharuponizhayushchee_frukt_led_yablochnyy_s_vkus_apelsina_70g",
+          "unitPriceRub": 428.43,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.07
+        }
+      }
     },
     {
       "id": "millet",
       "name": "Пшено",
       "unit": 1000,
       "unitLabel": "уп. 1кг",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 28.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 28.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Крупа Пшено 800г",
+          "productId": "3139480009",
+          "url": "https://magnit.ru/product/3139480009-krupa_psheno_1s_fas_800g_6",
+          "unitPriceRub": 36.24,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.8
+        }
+      }
     },
     {
       "id": "bulgur",
@@ -1343,21 +1567,49 @@
       "name": "Масло подсолнечное",
       "unit": 1000,
       "unitLabel": "уп. 1л",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 99.99
+      },
+      "offers": {
+        "magnit": {
+          "price": 99.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Масло подсолнечное 900мл",
+          "productId": "1000029331",
+          "url": "https://magnit.ru/product/1000029331-maslo_podsolnechnoe_rafinirovannoe_dezodorirovannoe_900ml",
+          "unitPriceRub": 111.1,
+          "unitPriceUnit": "l",
+          "packageQuantity": 0.9
+        }
+      }
     },
     {
       "id": "green_beans",
       "name": "Фасоль стручковая",
       "unit": 400,
       "unitLabel": "уп. 400г",
-      "prices": {},
-      "offers": {}
+      "prices": {
+        "magnit": 104.95
+      },
+      "offers": {
+        "magnit": {
+          "price": 104.95,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Фасоль стручковая быстрозамороженная (за 500г)",
+          "productId": "1499919384",
+          "url": "https://magnit.ru/product/1499919384-fasol_struchkovaya_zamorozhennaya_v_10",
+          "unitPriceRub": 209.9,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.5
+        }
+      }
     }
   ],
   "storeUpdatedAt": {
     "pyaterochka": "2026-12-23T10:31:23Z",
-    "magnit": "2026-12-25T03:38:44Z",
+    "magnit": "2026-12-26T03:33:06Z",
     "auchan": "2026-12-23T10:31:23Z"
   }
 }
