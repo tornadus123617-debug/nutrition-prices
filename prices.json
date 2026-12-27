@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T03:33:06Z",
+  "updatedAt": "2026-12-27T03:37:25Z",
   "currency": "RUB",
   "stores": [
     {
@@ -527,7 +527,7 @@
       "unitLabel": "уп. 500г",
       "prices": {
         "pyaterochka": 259.99,
-        "magnit": 120.84,
+        "magnit": 139.99,
         "auchan": 224.99
       },
       "offers": {
@@ -543,13 +543,13 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 120.84,
+          "price": 139.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Томаты (за 500г)",
-          "productId": "3412070012",
-          "url": "https://magnit.ru/product/3412070012-tomaty",
-          "unitPriceRub": 241.68,
+          "title": "Томаты розовые (за 500г)",
+          "productId": "3412110002",
+          "url": "https://magnit.ru/product/3412110002-tomaty_rozovye_1kg",
+          "unitPriceRub": 279.98,
           "unitPriceUnit": "kg",
           "packageQuantity": 0.5
         },
@@ -572,20 +572,20 @@
       "unit": 200,
       "unitLabel": "уп. 200г",
       "prices": {
-        "magnit": 46.69,
+        "magnit": 46.79,
         "auchan": 69.99
       },
       "offers": {
         "magnit": {
-          "price": 46.69,
+          "price": 46.79,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Творог Нежный Савушкин 5% 125г",
-          "productId": "1079990193",
-          "url": "https://magnit.ru/product/1079990193-tvorog_savushkin_nezhnyy_myagkiy_5_125g",
-          "unitPriceRub": 373.52,
+          "title": "Творог мягкий без сахара с высоким содержанием белка Домик в Деревне 5% 150г",
+          "productId": "8000030462",
+          "url": "https://magnit.ru/product/8000030462-domik_v_derevne_tvorog_myagkiy_5_150g_pl_van",
+          "unitPriceRub": 311.93,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.125
+          "packageQuantity": 0.15
         },
         "auchan": {
           "price": 69.99,
@@ -629,7 +629,7 @@
       "unitLabel": "уп. 500г",
       "prices": {
         "pyaterochka": 62.99,
-        "magnit": 119.99,
+        "magnit": 133.99,
         "auchan": 69.99
       },
       "offers": {
@@ -645,15 +645,15 @@
           "packageQuantity": 0.26
         },
         "magnit": {
-          "price": 119.99,
+          "price": 133.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Йогурт Платье в горошек классический 2.5% 900г",
-          "productId": "1000304500",
-          "url": "https://magnit.ru/product/1000304500-plate_v_goroshek_yogurt_klas_2_5_900g_pl_but",
-          "unitPriceRub": 133.32,
+          "title": "Йогурт Платье в горошек классический термостатный 2.5% 700г",
+          "productId": "1000560069",
+          "url": "https://magnit.ru/product/1000560069-plate_v_goroshek_yogurt_klassich_term_2_5_700g_pl_ved",
+          "unitPriceRub": 191.41,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.9
+          "packageQuantity": 0.7
         },
         "auchan": {
           "price": 69.99,
@@ -675,7 +675,7 @@
       "unitLabel": "уп. 1кг",
       "prices": {
         "pyaterochka": 79.99,
-        "magnit": 87.03,
+        "magnit": 144.93,
         "auchan": 109.99
       },
       "offers": {
@@ -691,15 +691,15 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 87.03,
+          "price": 144.93,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Яблоки Гренни Смит (за 800г)",
-          "productId": "3414400005",
-          "url": "https://magnit.ru/product/3414400005-yabloki_grenni_smit",
-          "unitPriceRub": 108.79,
+          "title": "Яблоки Гренни смит (за 1.30кг)",
+          "productId": "8000020104",
+          "url": "https://magnit.ru/product/8000020104-yabloki_grenni_smit_fasovannye_1kg",
+          "unitPriceRub": 111.48,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.8
+          "packageQuantity": 1.3
         },
         "auchan": {
           "price": 109.99,
@@ -1075,7 +1075,7 @@
       "unitLabel": "уп. 1кг",
       "prices": {
         "pyaterochka": 36.99,
-        "magnit": 69.99
+        "magnit": 99.99
       },
       "offers": {
         "pyaterochka": {
@@ -1090,13 +1090,13 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 69.99,
+          "price": 99.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Морковь мытая (за 1кг)",
-          "productId": "8000114060",
-          "url": "https://magnit.ru/product/8000114060-morkov_mytaya_1kg_bf_",
-          "unitPriceRub": 69.99,
+          "title": "Морковь мытая 1кг",
+          "productId": "1445100176",
+          "url": "https://magnit.ru/product/1445100176-morkov_mytaya_fasovannaya_1upak",
+          "unitPriceRub": 99.99,
           "unitPriceUnit": "kg",
           "packageQuantity": 1.0
         }
@@ -1274,19 +1274,19 @@
       "unit": 1000,
       "unitLabel": "уп. 1кг",
       "prices": {
-        "magnit": 56.74
+        "magnit": 43.99
       },
       "offers": {
         "magnit": {
-          "price": 56.74,
+          "price": 43.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Лук репчатый (за 1.20кг)",
-          "productId": "3413351102",
-          "url": "https://magnit.ru/product/3413351102-luk_repchatyy_fasovannyy_1kg",
-          "unitPriceRub": 47.28,
+          "title": "Лук красный (за 400г)",
+          "productId": "3414400017",
+          "url": "https://magnit.ru/product/3414400017-luk_krasnyy",
+          "unitPriceRub": 109.97,
           "unitPriceUnit": "kg",
-          "packageQuantity": 1.2
+          "packageQuantity": 0.4
         }
       }
     },
@@ -1362,19 +1362,19 @@
       "unit": 1000,
       "unitLabel": "уп. 1кг",
       "prices": {
-        "magnit": 99.99
+        "magnit": 109.99
       },
       "offers": {
         "magnit": {
-          "price": 99.99,
+          "price": 109.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Свекла мытая 1кг",
-          "productId": "1445100177",
-          "url": "https://magnit.ru/product/1445100177-svekla_mytaya_fasovannaya_1upak",
-          "unitPriceRub": 99.99,
+          "title": "Свекла вареная 500г",
+          "productId": "1444500091",
+          "url": "https://magnit.ru/product/1444500091-svekla_varenaya_500g",
+          "unitPriceRub": 219.98,
           "unitPriceUnit": "kg",
-          "packageQuantity": 1.0
+          "packageQuantity": 0.5
         }
       }
     },
@@ -1609,7 +1609,7 @@
   ],
   "storeUpdatedAt": {
     "pyaterochka": "2026-12-23T10:31:23Z",
-    "magnit": "2026-12-26T03:33:06Z",
+    "magnit": "2026-12-27T03:37:25Z",
     "auchan": "2026-12-23T10:31:23Z"
   }
 }
