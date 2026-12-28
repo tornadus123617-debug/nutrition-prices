@@ -20,7 +20,7 @@
     }
   ],
   "coverage": {
-    "productsTotal": 48,
+    "productsTotal": 70,
     "productsWithPrices": 46,
     "offersTotal": 93,
     "storesTotal": 3
@@ -1617,6 +1617,182 @@
           "packageQuantity": 0.5
         }
       }
+    },
+    {
+      "id": "chicken_thighs",
+      "name": "Куриные бёдра",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "chicken_drumsticks",
+      "name": "Куриные голени",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "chicken_liver",
+      "name": "Куриная печень",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "turkey_mince",
+      "name": "Фарш индейки",
+      "unit": 400,
+      "unitLabel": "уп. 400г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "pork_shoulder",
+      "name": "Свинина (лопатка)",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "mackerel",
+      "name": "Скумбрия",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "herring",
+      "name": "Сельдь",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "canned_tuna",
+      "name": "Тунец консервированный",
+      "unit": 185,
+      "unitLabel": "уп. 185г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "canned_beans",
+      "name": "Фасоль консервированная",
+      "unit": 400,
+      "unitLabel": "уп. 400г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "pearl_barley",
+      "name": "Перловая крупа",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "tomato_paste",
+      "name": "Томатная паста",
+      "unit": 250,
+      "unitLabel": "уп. 250г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "canned_corn",
+      "name": "Кукуруза консервированная",
+      "unit": 400,
+      "unitLabel": "уп. 400г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "green_peas",
+      "name": "Зелёный горошек",
+      "unit": 400,
+      "unitLabel": "уп. 400г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "frozen_vegetable_mix",
+      "name": "Овощная смесь",
+      "unit": 400,
+      "unitLabel": "уп. 400г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "sauerkraut",
+      "name": "Капуста квашеная",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "pickles",
+      "name": "Огурцы солёные",
+      "unit": 500,
+      "unitLabel": "уп. 500г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "pears",
+      "name": "Груша",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "mandarins",
+      "name": "Мандарины",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "peanuts",
+      "name": "Арахис",
+      "unit": 200,
+      "unitLabel": "уп. 200г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "rye_bread",
+      "name": "Хлеб ржаной",
+      "unit": 400,
+      "unitLabel": "уп. 400г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "lavash",
+      "name": "Лаваш",
+      "unit": 250,
+      "unitLabel": "уп. 250г",
+      "prices": {},
+      "offers": {}
+    },
+    {
+      "id": "cornmeal",
+      "name": "Кукурузная крупа",
+      "unit": 1000,
+      "unitLabel": "уп. 1кг",
+      "prices": {},
+      "offers": {}
     }
   ],
   "storeUpdatedAt": {
