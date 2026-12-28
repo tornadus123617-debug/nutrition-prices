@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T03:37:25Z",
+  "updatedAt": "2026-12-28T03:45:08Z",
   "currency": "RUB",
   "stores": [
     {
@@ -22,7 +22,7 @@
   "coverage": {
     "productsTotal": 48,
     "productsWithPrices": 46,
-    "offersTotal": 92,
+    "offersTotal": 93,
     "storesTotal": 3
   },
   "products": [
@@ -171,7 +171,7 @@
       "unitLabel": "уп. 1кг",
       "prices": {
         "pyaterochka": 439.99,
-        "magnit": 377.98,
+        "magnit": 519.99,
         "auchan": 429.99
       },
       "offers": {
@@ -187,15 +187,15 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 377.98,
+          "price": 519.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Грудка цыпленка-бройлера (за 1.05кг)",
-          "productId": "1000233459",
-          "url": "https://magnit.ru/product/1000233459-grudka_tsb_okhl_lotok_1_kg_v_lotok_ooo_soyuzptitseprom_5",
-          "unitPriceRub": 359.98,
+          "title": "Филе цыпленка-бройлера (за 1кг)",
+          "productId": "1000233462",
+          "url": "https://magnit.ru/product/1000233462-file_tsb_okhl_lotok_1_kg_v_lotok_ooo_soyuzptitseprom_5",
+          "unitPriceRub": 519.99,
           "unitPriceUnit": "kg",
-          "packageQuantity": 1.05
+          "packageQuantity": 1.0
         },
         "auchan": {
           "price": 429.99,
@@ -435,7 +435,7 @@
       "unitLabel": "уп. 10шт",
       "prices": {
         "pyaterochka": 194.99,
-        "magnit": 159.99,
+        "magnit": 109.99,
         "auchan": 82.99
       },
       "offers": {
@@ -451,15 +451,15 @@
           "packageQuantity": 1.3
         },
         "magnit": {
-          "price": 159.99,
+          "price": 109.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Яйцо куриное С1 Тульская 15шт",
-          "productId": "8000163739",
-          "url": "https://magnit.ru/product/8000163739-tulskaya_yaytso_kurinoe_s1_15sht_boks",
-          "unitPriceRub": 10.67,
+          "title": "Яйцо куриное Тульская С1 10шт",
+          "productId": "1000567215",
+          "url": "https://magnit.ru/product/1000567215-tulskaya_yaytso_kurinoe_s1_10_sht_boks",
+          "unitPriceRub": 11.0,
           "unitPriceUnit": "pcs",
-          "packageQuantity": 15.0
+          "packageQuantity": 10.0
         },
         "auchan": {
           "price": 82.99,
@@ -606,7 +606,8 @@
       "unit": 1000,
       "unitLabel": "уп. 1кг",
       "prices": {
-        "auchan": 149.99
+        "auchan": 149.99,
+        "magnit": 119.99
       },
       "offers": {
         "auchan": {
@@ -619,6 +620,17 @@
           "unitPriceRub": 149.99,
           "unitPriceUnit": "kg",
           "packageQuantity": 1.0
+        },
+        "magnit": {
+          "price": 119.99,
+          "priceKind": "regular",
+          "isComparable": true,
+          "title": "Бананы мини (за 400г)",
+          "productId": "1444282057",
+          "url": "https://magnit.ru/product/1444282057-banany_mini_1kg",
+          "unitPriceRub": 299.97,
+          "unitPriceUnit": "kg",
+          "packageQuantity": 0.4
         }
       }
     },
@@ -675,7 +687,7 @@
       "unitLabel": "уп. 1кг",
       "prices": {
         "pyaterochka": 79.99,
-        "magnit": 144.93,
+        "magnit": 68.89,
         "auchan": 109.99
       },
       "offers": {
@@ -691,15 +703,15 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 144.93,
+          "price": 68.89,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Яблоки Гренни смит (за 1.30кг)",
-          "productId": "8000020104",
-          "url": "https://magnit.ru/product/8000020104-yabloki_grenni_smit_fasovannye_1kg",
-          "unitPriceRub": 111.48,
+          "title": "Яблоки фасованные (за 1кг)",
+          "productId": "1444500129",
+          "url": "https://magnit.ru/product/1444500129-yabloki_fasovannye",
+          "unitPriceRub": 68.89,
           "unitPriceUnit": "kg",
-          "packageQuantity": 1.3
+          "packageQuantity": 1.0
         },
         "auchan": {
           "price": 109.99,
@@ -893,7 +905,7 @@
       "unitLabel": "уп. 1кг",
       "prices": {
         "pyaterochka": 1119.0,
-        "magnit": 249.99,
+        "magnit": 199.99,
         "auchan": 1149.99
       },
       "offers": {
@@ -909,15 +921,15 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 249.99,
+          "price": 199.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Чевапчичи Мираторг из говядины 300г",
-          "productId": "1000175220",
-          "url": "https://magnit.ru/product/1000175220-miratorg_chevapchichi_iz_govyad_0_3kg_mgs_myasn_pr_bryanskaya_mk_4",
-          "unitPriceRub": 833.3,
+          "title": "Бургер Мираторг из говядины 200г",
+          "productId": "1000161890",
+          "url": "https://magnit.ru/product/1000161890-burger_miratorg_iz_govyadiny_200g",
+          "unitPriceRub": 999.95,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.3
+          "packageQuantity": 0.2
         },
         "auchan": {
           "price": 1149.99,
@@ -1109,7 +1121,7 @@
       "unitLabel": "уп. 500г",
       "prices": {
         "pyaterochka": 309.99,
-        "magnit": 269.99,
+        "magnit": 199.99,
         "auchan": 234.99
       },
       "offers": {
@@ -1125,15 +1137,15 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 269.99,
+          "price": 199.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Огурцы гладкие M Свежесть 600г",
-          "productId": "1000172627",
-          "url": "https://magnit.ru/product/1000172627-ogurtsy_gladkie_600g",
-          "unitPriceRub": 449.98,
+          "title": "Огурцы короткоплодные пупырчатые (за 500г)",
+          "productId": "1000143746",
+          "url": "https://magnit.ru/product/1000143746-ogurtsy_korotkoplodnye_pupyrchatye",
+          "unitPriceRub": 399.98,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.6
+          "packageQuantity": 0.5
         },
         "auchan": {
           "price": 234.99,
@@ -1296,17 +1308,17 @@
       "unit": 1000,
       "unitLabel": "уп. 1кг",
       "prices": {
-        "magnit": 116.99
+        "magnit": 119.99
       },
       "offers": {
         "magnit": {
-          "price": 116.99,
+          "price": 119.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Перец сладкий красный (за 300г)",
-          "productId": "1000152218",
-          "url": "https://magnit.ru/product/1000152218-perets_sladkiy_krasnyy_tsena_za_kg_10",
-          "unitPriceRub": 389.97,
+          "title": "Перец сладкий оранжевый (за 300г)",
+          "productId": "1444282022",
+          "url": "https://magnit.ru/product/1444282022-perets_oranzhevyy_1kg",
+          "unitPriceRub": 399.97,
           "unitPriceUnit": "kg",
           "packageQuantity": 0.3
         }
@@ -1318,19 +1330,19 @@
       "unit": 1000,
       "unitLabel": "уп. 1кг",
       "prices": {
-        "magnit": 314.99
+        "magnit": 79.99
       },
       "offers": {
         "magnit": {
-          "price": 314.99,
+          "price": 79.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Кабачки (за 700г)",
-          "productId": "3412080003",
-          "url": "https://magnit.ru/product/3412080003-kabachki",
-          "unitPriceRub": 449.99,
+          "title": "Семена Рости Кабачок Белоплодный 10г",
+          "productId": "4000096410",
+          "url": "https://magnit.ru/product/4000096410-kabachok_beloplodnyy_10g_rosti_tpk",
+          "unitPriceRub": 7999.0,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.7
+          "packageQuantity": 0.01
         }
       }
     },
@@ -1340,19 +1352,19 @@
       "unit": 400,
       "unitLabel": "уп. 400г",
       "prices": {
-        "magnit": 123.96
+        "magnit": 229.99
       },
       "offers": {
         "magnit": {
-          "price": 123.96,
+          "price": 229.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Шампиньоны М Свежесть (за 400г)",
-          "productId": "3024150001",
-          "url": "https://magnit.ru/product/3024150001-griby_shampinony_1kg",
-          "unitPriceRub": 309.9,
+          "title": "Шампиньоны Моя цена резаные быстрозамороженные 700г",
+          "productId": "1000185753",
+          "url": "https://magnit.ru/product/1000185753-shampinony_moya_tsena_bystrozamorozhennye_narezannye_700g",
+          "unitPriceRub": 328.56,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.4
+          "packageQuantity": 0.7
         }
       }
     },
@@ -1472,19 +1484,19 @@
       "unit": 200,
       "unitLabel": "уп. 200г",
       "prices": {
-        "magnit": 149.99
+        "magnit": 255.46
       },
       "offers": {
         "magnit": {
-          "price": 149.99,
+          "price": 255.46,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Сыр Николаевские сыроварни Российский 50% 180г",
-          "productId": "1000531310",
-          "url": "https://magnit.ru/product/1000531310-nikolaevskie_syrovarni_syr_rossiyskiy_50_180g",
-          "unitPriceRub": 833.28,
+          "title": "Сыр Российский Моя цена весовой (за 350г)",
+          "productId": "1000057898",
+          "url": "https://magnit.ru/product/1000057898-moya_tsena_syr_rossiyskiy_45_50_f_3_5",
+          "unitPriceRub": 729.89,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.18
+          "packageQuantity": 0.35
         }
       }
     },
@@ -1609,7 +1621,7 @@
   ],
   "storeUpdatedAt": {
     "pyaterochka": "2026-12-23T10:31:23Z",
-    "magnit": "2026-12-27T03:37:25Z",
+    "magnit": "2026-12-28T03:45:08Z",
     "auchan": "2026-12-23T10:31:23Z"
   }
 }
