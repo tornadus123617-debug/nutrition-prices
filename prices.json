@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-01T03:45:06Z",
+  "updatedAt": "2027-01-02T03:35:39Z",
   "currency": "RUB",
   "stores": [
     {
@@ -22,7 +22,7 @@
   "coverage": {
     "productsTotal": 70,
     "productsWithPrices": 67,
-    "offersTotal": 113,
+    "offersTotal": 112,
     "storesTotal": 3
   },
   "products": [
@@ -171,7 +171,7 @@
       "unitLabel": "уп. 1кг",
       "prices": {
         "pyaterochka": 439.99,
-        "magnit": 388.48,
+        "magnit": 529.99,
         "auchan": 429.99
       },
       "offers": {
@@ -187,15 +187,15 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 388.48,
+          "price": 529.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Грудка цыпленка-бройлера (за 1.05кг)",
-          "productId": "1000233459",
-          "url": "https://magnit.ru/product/1000233459-grudka_tsb_okhl_lotok_1_kg_v_lotok_ooo_soyuzptitseprom_5",
-          "unitPriceRub": 369.98,
+          "title": "Филе цыпленка-бройлера (за 1кг)",
+          "productId": "1000233462",
+          "url": "https://magnit.ru/product/1000233462-file_tsb_okhl_lotok_1_kg_v_lotok_ooo_soyuzptitseprom_5",
+          "unitPriceRub": 529.99,
           "unitPriceUnit": "kg",
-          "packageQuantity": 1.05
+          "packageQuantity": 1.0
         },
         "auchan": {
           "price": 429.99,
@@ -515,7 +515,7 @@
       "unitLabel": "уп. 500г",
       "prices": {
         "pyaterochka": 259.99,
-        "magnit": 124.49,
+        "magnit": 119.84,
         "auchan": 224.99
       },
       "offers": {
@@ -531,13 +531,13 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 124.49,
+          "price": 119.84,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Томаты Flamenco сливовидные (за 500г)",
-          "productId": "3413351104",
-          "url": "https://magnit.ru/product/3413351104-tomaty_sliva_na_vetke_tsena_za_kg",
-          "unitPriceRub": 248.98,
+          "title": "Томаты (за 500г)",
+          "productId": "3412070012",
+          "url": "https://magnit.ru/product/3412070012-tomaty",
+          "unitPriceRub": 239.68,
           "unitPriceUnit": "kg",
           "packageQuantity": 0.5
         },
@@ -893,7 +893,7 @@
       "unitLabel": "уп. 1кг",
       "prices": {
         "pyaterochka": 1119.0,
-        "magnit": 249.99,
+        "magnit": 199.99,
         "auchan": 1149.99
       },
       "offers": {
@@ -909,15 +909,15 @@
           "packageQuantity": 1.0
         },
         "magnit": {
-          "price": 249.99,
+          "price": 199.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Чевапчичи Мираторг из говядины 300г",
-          "productId": "1000175220",
-          "url": "https://magnit.ru/product/1000175220-miratorg_chevapchichi_iz_govyad_0_3kg_mgs_myasn_pr_bryanskaya_mk_4",
-          "unitPriceRub": 833.3,
+          "title": "Бургер из говядины Мираторг 200г",
+          "productId": "1000161890",
+          "url": "https://magnit.ru/product/1000161890-burger_miratorg_iz_govyadiny_200g",
+          "unitPriceRub": 999.95,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.3
+          "packageQuantity": 0.2
         },
         "auchan": {
           "price": 1149.99,
@@ -1109,7 +1109,6 @@
       "unitLabel": "уп. 500г",
       "prices": {
         "pyaterochka": 309.99,
-        "magnit": 269.99,
         "auchan": 234.99
       },
       "offers": {
@@ -1123,17 +1122,6 @@
           "unitPriceRub": 309.99,
           "unitPriceUnit": "kg",
           "packageQuantity": 1.0
-        },
-        "magnit": {
-          "price": 269.99,
-          "priceKind": "regular",
-          "isComparable": true,
-          "title": "Огурцы гладкие M Свежесть 600г",
-          "productId": "1000172627",
-          "url": "https://magnit.ru/product/1000172627-ogurtsy_gladkie_600g",
-          "unitPriceRub": 449.98,
-          "unitPriceUnit": "kg",
-          "packageQuantity": 0.6
         },
         "auchan": {
           "price": 234.99,
@@ -1332,19 +1320,19 @@
       "unit": 1000,
       "unitLabel": "уп. 1кг",
       "prices": {
-        "magnit": 349.99
+        "magnit": 79.99
       },
       "offers": {
         "magnit": {
-          "price": 349.99,
+          "price": 79.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Кабачки (за 700г)",
-          "productId": "3412080003",
-          "url": "https://magnit.ru/product/3412080003-kabachki",
-          "unitPriceRub": 499.99,
+          "title": "Семена Рости Кабачок Белоплодный 10г",
+          "productId": "4000096410",
+          "url": "https://magnit.ru/product/4000096410-kabachok_beloplodnyy_10g_rosti_tpk",
+          "unitPriceRub": 7999.0,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.7
+          "packageQuantity": 0.01
         }
       }
     },
@@ -1730,19 +1718,19 @@
       "unit": 500,
       "unitLabel": "уп. 500г",
       "prices": {
-        "magnit": 164.99
+        "magnit": 149.99
       },
       "offers": {
         "magnit": {
-          "price": 164.99,
+          "price": 149.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Слабосоленая сельдь Олюторская неразделанная Океан (за 300г)",
-          "productId": "8000135601",
-          "url": "https://magnit.ru/product/8000135601-okean_seld_olyutorskaya_nerazdelannaya_s_s_v_u",
-          "unitPriceRub": 549.97,
+          "title": "Сельдь атлантическая соленая неразделанная 300+ весовая (за 500г)",
+          "productId": "1000026661",
+          "url": "https://magnit.ru/product/1000026661-seld_atlanticheskaya_krupn_sl_sol_n_razd_450_v_golofaev_8",
+          "unitPriceRub": 299.98,
           "unitPriceUnit": "kg",
-          "packageQuantity": 0.3
+          "packageQuantity": 0.5
         }
       }
     },
@@ -1781,9 +1769,9 @@
           "price": 69.99,
           "priceKind": "regular",
           "isComparable": true,
-          "title": "Фасоль Моя цена белая 360г",
-          "productId": "1000255621",
-          "url": "https://magnit.ru/product/1000255621-fasol_belaya_moya_tsena_360gr",
+          "title": "Фасоль Моя цена красная натуральная 360г",
+          "productId": "1000189502",
+          "url": "https://magnit.ru/product/1000189502-fasol_krasnaya_moya_tsena_naturalnaya_360g",
           "unitPriceRub": 194.42,
           "unitPriceUnit": "kg",
           "packageQuantity": 0.36
@@ -2079,7 +2067,7 @@
   ],
   "storeUpdatedAt": {
     "pyaterochka": "2026-12-23T10:31:23Z",
-    "magnit": "2027-01-01T03:45:06Z",
+    "magnit": "2027-01-02T03:35:39Z",
     "auchan": "2026-12-23T10:31:23Z"
   }
 }
